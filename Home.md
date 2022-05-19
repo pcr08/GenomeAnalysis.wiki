@@ -11,3 +11,4 @@ It contains the following information:
 * [5. Mapping](https://github.com/pcr08/GenomeAnalysis/wiki/5.-Mapping)
 * [6. Phylogenetic reconstruction](https://github.com/pcr08/GenomeAnalysis/wiki/6.-Phylogenetic-reconstruction)
 * [7. Extra Analyses](https://github.com/pcr08/GenomeAnalysis/wiki/7.-Extra-Analyses)
+* [8. Conclusions](https://github.com/pcr08/GenomeAnalysis/wiki/8.-Conclusions)
